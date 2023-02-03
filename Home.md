@@ -1,1 +1,1 @@
-esti prst
+buzele tale 2 petale
